@@ -1,6 +1,5 @@
 # Assignment #3 - Dynamic website using PHP and MySQL, Form validation and deployment
 
-GitHub link: https://github.com/RaZaZeLwithstyle/ip-assignment3
 Live: https://gentle-mountain-18126.herokuapp.com/
 
 ## Abstract
@@ -19,7 +18,14 @@ Operating System as preferred: Windows, Mac or Linux.
 
 ## Results
 Result of this project is a functional dynamic website which also included validation, authorization and password encryption in the build-up.
-
+![](https://github.com/RaZaZeLwithstyle/ip-assignment3/blob/master/Documentation/LogIn.PNG)
+<br>
+![](https://github.com/RaZaZeLwithstyle/ip-assignment3/blob/master/Documentation/login%20code.PNG)
+<br>
+![](https://github.com/RaZaZeLwithstyle/ip-assignment3/blob/master/Documentation/Register.PNG)
+<br>
+![](https://github.com/RaZaZeLwithstyle/ip-assignment3/blob/master/Documentation/registration%20code.PNG)
+<br>
 ## Future Work 
 Purpose of this project was making a dynamic website so not much attention was pointed towards the design of the website, so for the future work, styling of the website can be upgraded and some content better organized.
 ## References 
